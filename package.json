@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "name": "guoyuan",
+  "version": "1.0.0",
+  "description": "\"果缘助学\"是一个连接有在读大学生的困难果农与高校学生的农产品电商平台。通过去中间化的直连模式，帮助果农增收，为学生提供高性价比水果，同时传递温暖与情感。",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

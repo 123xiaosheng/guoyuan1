@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车 - 果缘助学</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🍎 果缘助学</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html">商品浏览</a></li>
+                <li><a href="student-auth.html">学生认证</a></li>
+                <li><a href="farmer-auth.html">果农认证</a></li>
+                <li><a href="cart.html" class="active">购物车 <span id="cart-count">0</span></a></li>
+                <li><a href="profile.html" id="profile-link">个人中心</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 购物车内容 -->
+    <div class="cart-container">
+        <h2 style="text-align: center; margin-bottom: 2rem;">我的购物车</h2>
+        
+        <div id="cart-items">
+            <!-- 购物车商品将通过JS动态加载 -->
+        </div>
+        
+        <div class="cart-summary" id="cart-summary">
+            <!-- 购物车汇总将通过JS动态加载 -->
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 果缘助学平台. 让每一份水果都传递温暖.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>

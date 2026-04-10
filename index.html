@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>果缘助学 - 连接果农与学生的温暖平台</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🍎 果缘助学</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">首页</a></li>
+                <li><a href="products.html">商品浏览</a></li>
+                <li><a href="student-auth.html">学生认证</a></li>
+                <li><a href="farmer-auth.html">果农认证</a></li>
+                <li><a href="cart.html">购物车 <span id="cart-count">0</span></a></li>
+                <li><a href="profile.html" id="profile-link">个人中心</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 轮播横幅 -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>每一份水果，都是一份温暖</h2>
+            <p>连接有在读大学生的困难果农与高校学生，让消费成为助学</p>
+            <div class="hero-buttons">
+                <a href="products.html" class="btn btn-primary">立即购买</a>
+                <a href="farmer-auth.html" class="btn btn-secondary">果农入驻</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心价值 -->
+    <section class="values">
+        <div class="container">
+            <h2 class="section-title">为什么选择果缘助学？</h2>
+            <div class="value-cards">
+                <div class="value-card">
+                    <div class="value-icon">💰</div>
+                    <h3>高性价比</h3>
+                    <p>源头直供，价格低于校园超市15%-30%</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">❤️</div>
+                    <h3>消费即助学</h3>
+                    <p>每一次购买，都帮助了一个大学生家庭</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">🌱</div>
+                    <h3>品质保证</h3>
+                    <p>可溯源至具体农户，真实透明的故事</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">👥</div>
+                    <h3>拼团优惠</h3>
+                    <p>与同学一起拼团，享受更优惠的价格</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 推荐商品 -->
+    <section class="featured-products">
+        <div class="container">
+            <h2 class="section-title">推荐商品</h2>
+            <div class="products-grid" id="featured-products">
+                <!-- 商品卡片将通过JS动态加载 -->
+            </div>
+            <div class="text-center">
+                <a href="products.html" class="btn btn-outline">查看更多商品</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 果农故事 -->
+    <section class="stories">
+        <div class="container">
+            <h2 class="section-title">果农故事</h2>
+            <div class="stories-grid" id="stories-grid">
+                <!-- 故事卡片将通过JS动态加载 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 果缘助学平台. 让每一份水果都传递温暖.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

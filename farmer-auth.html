@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>果农认证 - 果缘助学</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🍎 果缘助学</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="products.html">商品浏览</a></li>
+                <li><a href="student-auth.html">学生认证</a></li>
+                <li><a href="farmer-auth.html" class="active">果农认证</a></li>
+                <li><a href="cart.html">购物车 <span id="cart-count">0</span></a></li>
+                <li><a href="profile.html" id="profile-link">个人中心</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 认证表单 -->
+    <div class="form-container">
+        <h2 style="text-align: center; margin-bottom: 2rem; color: #667eea;">果农认证</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 2rem;">
+            如果您家有在读大学生，且面临水果销售困难，欢迎加入我们
+        </p>
+        
+        <form id="farmer-auth-form">
+            <div class="form-group">
+                <label for="name">果农姓名/家庭代表 *</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="studentName">在读大学生姓名 *</label>
+                <input type="text" id="studentName" name="studentName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="studentId">学生学号 *</label>
+                <input type="text" id="studentId" name="studentId" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="studentUniversity">学生就读学校 *</label>
+                <input type="text" id="studentUniversity" name="studentUniversity" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="location">产地位置 *</label>
+                <input type="text" id="location" name="location" required placeholder="例如：陕西延安">
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">联系电话 *</label>
+                <input type="tel" id="phone" name="phone" required pattern="[0-9]{11}">
+            </div>
+            
+            <div class="form-group">
+                <label for="email">邮箱</label>
+                <input type="email" id="email" name="email">
+            </div>
+            
+            <div class="form-group">
+                <label for="story">家庭故事（选填）</label>
+                <textarea id="story" name="story" placeholder="简要描述您的家庭情况和面临的困难，这将帮助更多学生了解您"></textarea>
+            </div>
+            
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">提交认证</button>
+                <a href="index.html" class="btn btn-outline">返回首页</a>
+            </div>
+        </form>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 果缘助学平台. 让每一份水果都传递温暖.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        document.getElementById('farmer-auth-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: document.getElementById('name').value,
+                studentName: document.getElementById('studentName').value,
+                studentId: document.getElementById('studentId').value,
+                studentUniversity: document.getElementById('studentUniversity').value,
+                location: document.getElementById('location').value,
+                phone: document.getElementById('phone').value,
+                email: document.getElementById('email').value,
+                story: document.getElementById('story').value
+            };
+            
+            farmerAuth(formData);
+            
+            setTimeout(() => {
+                window.location.href = 'profile.html';
+            }, 1500);
+        });
+    </script>
+</body>
+</html>
